@@ -1,0 +1,19 @@
+{
+  "name": "projedata-gestor-estoque",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "backend": "cd api && .\\\\mvnw quarkus:dev",
+    "frontend": "npm run dev --prefix interface",
+    "dev": "concurrently \"npm run frontend\" \"npm run backend\"",
+    "test": "concurrently \"npm run frontend\" \"npm run backend\" \"npm run test --prefix interface\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
